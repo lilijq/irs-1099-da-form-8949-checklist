@@ -2,6 +2,8 @@
 
 A concise, developer-maintained open reference checklist for reconciling **IRS Form 1099-DA** statements when **Box 1g (Cost Basis)** is left blank and **Box 9 (Noncovered Security)** is checked.
 
+- **Free 1099-DA CSV Health Checker (100% browser-local, zero-upload, zero-SSN):** [fix1099da.usesheetforge.com/tools/1099-da-checker](https://fix1099da.usesheetforge.com/tools/1099-da-checker)
+- **16 Exchange & Wallet Cost-Basis Export Guides:** [fix1099da.usesheetforge.com/exchanges](https://fix1099da.usesheetforge.com/exchanges) · **8 IRS Box Guides:** [fix1099da.usesheetforge.com/form-fields](https://fix1099da.usesheetforge.com/form-fields)
 - **Free 15-Second Overpayment Calculator (no login):** [fix1099da.usesheetforge.com/calculator](https://fix1099da.usesheetforge.com/calculator)
 - **Zero-SSN Browser Redaction & Form 8949 Workbench:** [fix1099da.usesheetforge.com/workbench](https://fix1099da.usesheetforge.com/workbench)
 - **Broker & Tax Software Guides (Coinbase, Robinhood, Kraken, PayPal, Cash App, Gemini, TurboTax, FreeTaxUSA, H&R Block):** [fix1099da.usesheetforge.com/guides](https://fix1099da.usesheetforge.com/guides)
